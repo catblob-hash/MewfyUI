@@ -1,7 +1,7 @@
 # MewfyUI
 
 MewfyUI is an iPhone and iPad client for ComfyUI servers you run yourself. Add a server by its
-address on your network or VPN, then use that server's own ComfyUI interface with touch, a
+address on your network, then use that server's own ComfyUI interface with touch, a
 hardware keyboard and a pointer. A server can also be set to start over SSH, so connecting
 starts ComfyUI there when it isn't running.
 
